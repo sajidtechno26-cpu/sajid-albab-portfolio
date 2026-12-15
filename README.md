@@ -1,14 +1,20 @@
-# Sajid Albab — Portfolio
+# Md Sajid Albab — Portfolio
 
-A responsive, static portfolio for Sajid Albab, configured to claim `itsme.sajidalbab` on runs.at.dev.
+A React + TypeScript portfolio for Md Sajid Albab, a keyword researcher and Facebook/Google Ads specialist. The design and content are based on the supplied portfolio archive. The domain claim for `itsme.sajidalbab` is in `domains/itsme.sajidalbab.json`.
 
 ## Run locally
 
-Open `index.html` in a browser. No build step or package installation is required.
+```bash
+npm install
+npm run dev
+```
 
-## Customize
+Create a production build with `npm run build`; check TypeScript with `npm run lint`.
 
-- Update the copy and project details in `index.html`.
-- Adjust colors, typography, and layout in `styles.css`.
-- Update the GitHub links if the profile or repository changes.
-- The domain claim is in `domains/itsme.sajidalbab.json`.
+## Content and assets
+
+- Portfolio copy and profile links: `src/data/portfolioContent.ts`
+- Profile photo and downloadable CV: `public/assets/aistudio/`
+- Domain claim: `domains/itsme.sajidalbab.json`
+
+The sample case studies are explicitly labeled as templates; replace them only with verified client work and results.
