@@ -24,7 +24,7 @@ export const BRAND_ASSETS: BrandAssetsConfig = {
   cvDownloadUrl: '/assets/aistudio/Profile__1__d56cb365.pdf',
   cvFileName: 'Md-Sajid-Albab-CV.pdf',
   // Update when a custom domain is purchased
-  customDomainPlaceholder: 'https://itsme.sajidalbab.runs.at.dev',
+  customDomainPlaceholder: 'https://itsme-sajidalbab.runs-at.dev',
   // Optional: Paste a Formspree or Web3Forms endpoint URL (e.g. "https://formspree.io/f/your-id")
   // When null, the contact form validates input and opens a pre-filled email draft via mailto:.
   contactFormEndpoint: null,
